@@ -12,7 +12,7 @@
     "checkedAt": "2026-12-04"
   },
   "https://note.com/bookcultureclub/n/naf4b87294a29": {
-    "hash": "4bb615067e2b443ccf3c965db876ed1fa07789cd57ebaeecb37adf93c548b026",
+    "hash": "44178899239d6c597f5c28f2140bafae494e950407a3393e39ad3b58603e7912",
     "facts": [
       "料金 1000円",
       "料金 500円",
@@ -123,7 +123,10 @@
       "日付 2027-1-12",
       "日付 2027-3-28"
     ],
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "failing": true,
+    "reason": "403",
+    "failedAt": "2026-12-04"
   },
   "https://adv-kikaku.com/comitia19/": {
     "hash": "239262269ac460c2ef10ee0d013c7890cc0ff52017c7b7dd276d823a13883c4d",
@@ -186,7 +189,7 @@
     "checkedAt": "2026-12-04"
   },
   "https://www.comitia.co.jp/html/158.html": {
-    "hash": "3ef98ca5e6e2fc9f877c774afa3e29a8cd4959a6b91251a42e0719d960fc2ac0",
+    "hash": "2683b8dc1256a1dead74d48ea1ccd660b249b6410df8e911e3c26d384be15ce4",
     "facts": [
       "日付 10-23",
       "日付 10-27",
