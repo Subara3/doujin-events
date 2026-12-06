@@ -9,21 +9,12 @@
       "日付 2027-5-23",
       "日付 2027-9-5"
     ],
-    "checkedAt": "2026-12-05"
-  },
-  "https://note.com/bookcultureclub/n/naf4b87294a29": {
-    "hash": "44178899239d6c597f5c28f2140bafae494e950407a3393e39ad3b58603e7912",
-    "facts": [
-      "料金 1000円",
-      "料金 500円",
-      "日付 2026-12-5"
-    ],
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-06"
   },
   "https://techbookfest.org/event/tbf21": {
     "hash": "6b394552024adcbfaab5d9c9aacb4838d0d9fec4d79c96955c93773cc7aafc41",
     "facts": [],
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-06"
   },
   "https://canbadge-arc.com/mixket/about/?id=events": {
     "hash": "569f043b27d491eb092e06771d8b211cd48207c1b78f067296b1a4b4467e2599",
@@ -38,7 +29,7 @@
       "時刻 15:00",
       "時刻 16:00"
     ],
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-06"
   },
   "https://tamacomi.info/": {
     "hash": "37d42f57349b375bc3d0d7bee3cde8d7042de75a2f6be134845a0af8c2088573",
@@ -48,7 +39,7 @@
       "時刻 12:00",
       "時刻 16:00"
     ],
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-06"
   },
   "https://www.jgarden.jp/html/schedule.html": {
     "hash": "5e397dd9dfaaa206de7cc705809525ce86df7af91be669b9f535997f8d39c82d",
@@ -58,63 +49,63 @@
       "時刻 11:00",
       "時刻 15:00"
     ],
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-06"
   },
   "https://bunfree.net/event/": {
     "hash": "fe7fda59d91567fd2781fbdb9df3d86403cafe7223c32b5796fcf2c36c66a279",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2026-12-05"
+    "failedAt": "2026-12-06"
   },
   "https://bunfree.net/event/u25tokyo01/": {
     "hash": "e0f55f6227a22c7ca6d9b3bb8c22d577e8be74908fd72bf02455547f13c4eea6",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2026-12-05"
+    "failedAt": "2026-12-06"
   },
   "https://bunfree.net/event/sapporo12/": {
     "hash": "beeb25759d3927ff07f46f58e17eab768b9e6279f14af60dc1bbe4bcc687374f",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2026-12-05"
+    "failedAt": "2026-12-06"
   },
   "https://bunfree.net/event/iwate12/": {
     "hash": "32411baf3379da002fd65f6ef1e9106b5d20be647536a143902fdc580e5e1b86",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2026-12-05"
+    "failedAt": "2026-12-06"
   },
   "https://bunfree.net/event/tokyo44/": {
     "hash": "f43baf7af528234783b684a010a3a2bef5203c2ba5b7e04e2493e8c522991d17",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2026-12-05"
+    "failedAt": "2026-12-06"
   },
   "https://bunfree.net/event/kagawa04/": {
     "hash": "35bb8f66137aeeab16dd5f4cf3fc290a3600de437c62505968043c071d761677",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2026-12-05"
+    "failedAt": "2026-12-06"
   },
   "https://bunfree.net/event/hiroshima09/": {
     "hash": "970facab368b5a0c31961d449d80f62e34d727a1a729a7511c344b7520a0850c",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2026-12-05"
+    "failedAt": "2026-12-06"
   },
   "https://bunfree.net/event/kyoto11/": {
     "hash": "440be30a69a350fc05176496ff39788b5ea567a844e95e2d31f476179ad55420",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2026-12-05"
+    "failedAt": "2026-12-06"
   },
   "https://www.q-comitia.com/": {
     "hash": "e5b9603f4cd0948e8dce490b44ef73f127dffb021eeef16976766b521b5407f7",
@@ -123,7 +114,10 @@
       "日付 2027-1-12",
       "日付 2027-3-28"
     ],
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-05",
+    "failing": true,
+    "reason": "403",
+    "failedAt": "2026-12-06"
   },
   "https://adv-kikaku.com/comitia19/": {
     "hash": "239262269ac460c2ef10ee0d013c7890cc0ff52017c7b7dd276d823a13883c4d",
@@ -136,7 +130,7 @@
       "日付 4-29",
       "時刻 23:59"
     ],
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-06"
   },
   "https://gataket.com/comitia/e/t63/": {
     "hash": "2dfbfcf4c319b536369b4e873f5414ad160c0ea24df14e3a1bc887e7c4fb383c",
@@ -148,7 +142,7 @@
       "時刻 10:30",
       "時刻 15:30"
     ],
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-06"
   },
   "https://n-comitia.com/": {
     "hash": "ceb3c7935c007887fdab89b0114aa9bbaba718da842d8d1c20192a0e7d9c7399",
@@ -163,7 +157,7 @@
       "時刻 11:30",
       "時刻 15:30"
     ],
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-06"
   },
   "https://www.k-comitia.com/": {
     "hash": "3d0fb77b7006fb591c0b414a39d21bfc046f9811b19d866b14a516ba83633edb",
@@ -185,7 +179,7 @@
       "時刻 16:00",
       "時刻 17:00"
     ],
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-06"
   },
   "https://www.comitia.co.jp/html/158.html": {
     "hash": "2683b8dc1256a1dead74d48ea1ccd660b249b6410df8e911e3c26d384be15ce4",
@@ -201,6 +195,6 @@
       "時刻 11:00",
       "時刻 16:00"
     ],
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-06"
   }
 }
