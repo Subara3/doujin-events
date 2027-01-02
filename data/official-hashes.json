@@ -8,7 +8,7 @@
       "日付 2027-5-23",
       "日付 2027-9-5"
     ],
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-02"
   },
   "https://canbadge-arc.com/mixket/about/?id=events": {
     "hash": "095431c9ed9d5bf943d7fd4eccab4390e1610b9cc64ac5d0ddba25ab69278381",
@@ -26,7 +26,7 @@
       "時刻 15:00",
       "時刻 16:00"
     ],
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-02"
   },
   "https://tamacomi.info/": {
     "hash": "37d42f57349b375bc3d0d7bee3cde8d7042de75a2f6be134845a0af8c2088573",
@@ -36,7 +36,7 @@
       "時刻 12:00",
       "時刻 16:00"
     ],
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-02"
   },
   "https://www.jgarden.jp/html/schedule.html": {
     "hash": "5e397dd9dfaaa206de7cc705809525ce86df7af91be669b9f535997f8d39c82d",
@@ -46,75 +46,72 @@
       "時刻 11:00",
       "時刻 15:00"
     ],
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-02"
   },
   "https://bunfree.net/event/": {
     "hash": "fe7fda59d91567fd2781fbdb9df3d86403cafe7223c32b5796fcf2c36c66a279",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2027-01-01"
+    "failedAt": "2027-01-02"
   },
   "https://bunfree.net/event/u25tokyo01/": {
     "hash": "e0f55f6227a22c7ca6d9b3bb8c22d577e8be74908fd72bf02455547f13c4eea6",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2027-01-01"
+    "failedAt": "2027-01-02"
   },
   "https://bunfree.net/event/sapporo12/": {
     "hash": "beeb25759d3927ff07f46f58e17eab768b9e6279f14af60dc1bbe4bcc687374f",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2027-01-01"
+    "failedAt": "2027-01-02"
   },
   "https://bunfree.net/event/iwate12/": {
     "hash": "32411baf3379da002fd65f6ef1e9106b5d20be647536a143902fdc580e5e1b86",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2027-01-01"
+    "failedAt": "2027-01-02"
   },
   "https://bunfree.net/event/tokyo44/": {
     "hash": "f43baf7af528234783b684a010a3a2bef5203c2ba5b7e04e2493e8c522991d17",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2027-01-01"
+    "failedAt": "2027-01-02"
   },
   "https://bunfree.net/event/kagawa04/": {
     "hash": "35bb8f66137aeeab16dd5f4cf3fc290a3600de437c62505968043c071d761677",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2027-01-01"
+    "failedAt": "2027-01-02"
   },
   "https://bunfree.net/event/hiroshima09/": {
     "hash": "970facab368b5a0c31961d449d80f62e34d727a1a729a7511c344b7520a0850c",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2027-01-01"
+    "failedAt": "2027-01-02"
   },
   "https://bunfree.net/event/kyoto11/": {
     "hash": "440be30a69a350fc05176496ff39788b5ea567a844e95e2d31f476179ad55420",
     "checkedAt": "2026-11-04",
     "failing": true,
     "reason": "403",
-    "failedAt": "2027-01-01"
+    "failedAt": "2027-01-02"
   },
   "https://www.q-comitia.com/": {
-    "hash": "e5b9603f4cd0948e8dce490b44ef73f127dffb021eeef16976766b521b5407f7",
+    "hash": "e97212a756cf8a3b743a544ce79a8a13d78de304a4b2db521787d41570fc3f35",
     "facts": [
       "料金 1000円",
       "日付 2027-1-12",
       "日付 2027-3-28"
     ],
-    "checkedAt": "2026-12-29",
-    "failing": true,
-    "reason": "403",
-    "failedAt": "2027-01-01"
+    "checkedAt": "2027-01-02"
   },
   "https://adv-kikaku.com/comitia19/": {
     "hash": "239262269ac460c2ef10ee0d013c7890cc0ff52017c7b7dd276d823a13883c4d",
@@ -127,7 +124,7 @@
       "日付 4-29",
       "時刻 23:59"
     ],
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-02"
   },
   "https://n-comitia.com/": {
     "hash": "7af43446dfbee0c436b897bc5d86611f2b0ac18bc67ffd31d5f71557dd329c28",
@@ -139,7 +136,7 @@
       "時刻 11:30",
       "時刻 15:30"
     ],
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-02"
   },
   "https://www.k-comitia.com/": {
     "hash": "955d76dc3cadc172ac5fa020dec7bb28c3f266018f6dd315a510b40836d2b915",
@@ -161,6 +158,6 @@
       "時刻 16:00",
       "時刻 17:00"
     ],
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-02"
   }
 }
